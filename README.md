@@ -1,4 +1,6 @@
-# Textbook RAG for Teachers and Students
+# Pagewise
+
+**Textbook answers for teachers and students**
 
 Ask a question, get an answer straight from the NCERT Class 11 textbook, with the exact page number and the actual figure from that page. If the book doesn't cover it, the app says so instead of making something up.
 

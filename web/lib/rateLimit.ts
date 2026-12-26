@@ -1,5 +1,5 @@
 /**
- * In-memory sliding-window rate limiter for Dumroo RAG.
+ * In-memory sliding-window rate limiter for Pagewise.
  * Limit: max 20 questions per 10 minutes per user/IP.
  */
 

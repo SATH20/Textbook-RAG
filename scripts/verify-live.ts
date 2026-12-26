@@ -36,7 +36,7 @@ async function verifyLiveTeacher() {
       const containsTeacherPortal = pageText.includes("Teacher") || pageText.includes("Ask Dumroo") || pageText.includes("Dashboard");
       const containsLoginForm = !!document.querySelector("input[type='password']");
       const containsStudentHeader = !!document.querySelector("[data-testid='student-header']");
-      const containsWelcomeBack = pageText.includes("Welcome back") || pageText.includes("Sign in to Dumroo.ai");
+      const containsWelcomeBack = pageText.includes("Welcome back") || pageText.includes("Sign in to Pagewise");
       const buttons = Array.from(document.querySelectorAll("button")).map((b) => b.textContent?.trim());
       return {
         containsTeacherPortal,

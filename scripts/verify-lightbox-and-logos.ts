@@ -36,10 +36,10 @@ async function main() {
   await page.goto(`${BASE_URL}/login`, { waitUntil: "networkidle2" });
   const loginTitle = await page.title();
   console.log(`Login page <title>: "${loginTitle}"`);
-  if (!loginTitle.includes("Dumroo AI · Sign in")) {
+  if (!loginTitle.includes("Pagewise · Sign in")) {
     console.warn("⚠️ Login title mismatch!");
   } else {
-    console.log("✓ Login <title> is correct: 'Dumroo AI · Sign in'");
+    console.log("✓ Login <title> is correct: 'Pagewise · Sign in'");
   }
   await page.screenshot({ path: path.join(screenshotsDir, "logo-login.png") });
   console.log("✓ Captured logo-login.png");
@@ -62,10 +62,10 @@ async function main() {
 
   const studentTitle = await page.title();
   console.log(`Student page <title>: "${studentTitle}"`);
-  if (!studentTitle.includes("Dumroo AI · Student")) {
+  if (!studentTitle.includes("Pagewise · Student")) {
     console.warn("⚠️ Student title mismatch!");
   } else {
-    console.log("✓ Student <title> is correct: 'Dumroo AI · Student'");
+    console.log("✓ Student <title> is correct: 'Pagewise · Student'");
   }
   await page.screenshot({ path: path.join(screenshotsDir, "logo-student.png") });
   console.log("✓ Captured logo-student.png");
@@ -245,10 +245,10 @@ async function main() {
 
   const teacherTitle = await page.title();
   console.log(`Teacher page <title>: "${teacherTitle}"`);
-  if (!teacherTitle.includes("Dumroo AI · Teacher")) {
+  if (!teacherTitle.includes("Pagewise · Teacher")) {
     console.warn("⚠️ Teacher title mismatch!");
   } else {
-    console.log("✓ Teacher <title> is correct: 'Dumroo AI · Teacher'");
+    console.log("✓ Teacher <title> is correct: 'Pagewise · Teacher'");
   }
   await page.screenshot({ path: path.join(screenshotsDir, "logo-teacher.png") });
   console.log("✓ Captured logo-teacher.png");

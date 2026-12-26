@@ -1,4 +1,4 @@
-# Deployment Guide for Dumroo RAG
+# Deployment Guide for Pagewise
 
 This document outlines the deployment instructions for Vercel, Supabase, and required environment variables.
 

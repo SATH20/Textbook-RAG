@@ -1,5 +1,5 @@
 /**
- * Evaluation script for Dumroo RAG pipeline against 18 benchmark questions
+ * Evaluation script for Pagewise pipeline against 18 benchmark questions
  * (10 in-book, 5 should-refuse, and 3 conversational follow-ups)
  * + 3x sentence completion check for "Explain Newton's second law".
  */
@@ -356,7 +356,7 @@ async function runEval() {
   const minSim = parseFloat(process.env.MIN_SIM || String(DEFAULT_MIN_SIM));
 
   console.log("=========================================================================================");
-  console.log(`DUMROO RAG PIPELINE EVALUATION (24 QUESTIONS, MIN_SIM = ${minSim})`);
+  console.log(`PAGEWISE RAG PIPELINE EVALUATION (24 QUESTIONS, MIN_SIM = ${minSim})`);
   console.log("=========================================================================================");
 
   const results: any[] = [];

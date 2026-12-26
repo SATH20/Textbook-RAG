@@ -1,33 +1,26 @@
-import type { Metadata } from "next";
-import { Plus_Jakarta_Sans, Inter } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Google_Sans_Flex } from "next/font/google";
 import "./globals.css";
 import "katex/dist/katex.min.css";
 
-const plusJakarta = Plus_Jakarta_Sans({
+const flex = Google_Sans_Flex({
   subsets: ["latin"],
-  weight: ["600", "700", "800"],
-  variable: "--font-heading",
-  display: "swap",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-sans",
+  axes: ["ROND", "opsz"],
+  variable: "--font-flex",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://dumroo.ai"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://dumroo-rag.vercel.app"),
   title: {
-    default: "Dumroo.ai · NCERT Textbook Tutor",
+    default: "Pagewise · NCERT Textbook Tutor",
     template: "%s",
   },
-  applicationName: "Dumroo.ai, AI Ecosystem for Education",
+  applicationName: "Pagewise",
   description: "Accurate, citation-backed NCERT learning for high school students and teachers.",
   openGraph: {
-    title: "Dumroo.ai, AI Ecosystem for Education",
-    siteName: "Dumroo.ai, AI Ecosystem for Education",
+    title: "Pagewise",
+    siteName: "Pagewise",
     description: "Accurate, citation-backed NCERT learning for high school students and teachers.",
   },
   icons: {
@@ -40,19 +33,26 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f6f7fe" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f1222" },
+  ],
+};
+
+// Runs before first paint so a saved or system dark theme never flashes light.
+const themeScript = `(function(){try{var t=localStorage.getItem("dumroo_theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}})()`;
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html
-      lang="en"
-      className={`${plusJakarta.variable} ${inter.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col font-sans bg-[#F7F8FC] text-[#334155]">
-        {children}
-      </body>
+    <html lang="en" className={flex.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }

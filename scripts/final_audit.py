@@ -1,4 +1,4 @@
-"""Final Audit and Semantic Search Verification for Dumroo RAG."""
+"""Final Audit and Semantic Search Verification for Pagewise."""
 
 import sys
 import os
@@ -15,7 +15,7 @@ def embed_query_text(query: str):
 def run_audit():
     client = get_supabase_client()
     print("=" * 80)
-    print("DUMROO RAG: FINAL COMPREHENSIVE AUDIT REPORT")
+    print("PAGEWISE RAG: FINAL COMPREHENSIVE AUDIT REPORT")
     print(f"Embedding Model: {EMBED_MODEL} | Dimensions: {EMBED_DIM}")
     print("=" * 80)
 

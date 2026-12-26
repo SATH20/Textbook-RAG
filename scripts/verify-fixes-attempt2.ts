@@ -36,8 +36,8 @@ async function run() {
 
   const loginTitle = await page.title();
   console.log(`Login page <title>: "${loginTitle}"`);
-  if (loginTitle !== "Dumroo.ai · Sign in") {
-    console.warn(`WARNING: Title mismatch! Expected "Dumroo.ai · Sign in", got "${loginTitle}"`);
+  if (loginTitle !== "Pagewise · Sign in") {
+    console.warn(`WARNING: Title mismatch! Expected "Pagewise · Sign in", got "${loginTitle}"`);
   } else {
     console.log(`✓ Login title is exact: "${loginTitle}"`);
   }
@@ -71,8 +71,8 @@ async function run() {
 
   const studentTitle = await page.title();
   console.log(`Student page <title>: "${studentTitle}"`);
-  if (studentTitle !== "Dumroo.ai · Student") {
-    console.warn(`WARNING: Student title mismatch! Expected "Dumroo.ai · Student", got "${studentTitle}"`);
+  if (studentTitle !== "Pagewise · Student") {
+    console.warn(`WARNING: Student title mismatch! Expected "Pagewise · Student", got "${studentTitle}"`);
   } else {
     console.log(`✓ Student title is exact: "${studentTitle}"`);
   }
@@ -264,8 +264,8 @@ async function run() {
 
   const teacherTitle = await page.title();
   console.log(`Teacher page <title>: "${teacherTitle}"`);
-  if (teacherTitle !== "Dumroo.ai · Teacher") {
-    console.warn(`WARNING: Teacher title mismatch! Expected "Dumroo.ai · Teacher", got "${teacherTitle}"`);
+  if (teacherTitle !== "Pagewise · Teacher") {
+    console.warn(`WARNING: Teacher title mismatch! Expected "Pagewise · Teacher", got "${teacherTitle}"`);
   } else {
     console.log(`✓ Teacher title is exact: "${teacherTitle}"`);
   }

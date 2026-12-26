@@ -41,8 +41,8 @@ async function main() {
       const html = document.body.innerHTML;
       const formExists = !!document.querySelector("form.space-y-4\\.5");
       const loginHeading = html.includes("Welcome back") && html.includes("Sign in to your account");
-      const studentSidebar = html.includes("Dumroo.ai · Student") || html.includes("student1@dumroo-demo.test");
-      const teacherHeader = html.includes("Dumroo.ai") && html.includes("Teacher");
+      const studentSidebar = html.includes("Pagewise · Student") || html.includes("student1@dumroo-demo.test");
+      const teacherHeader = html.includes("Pagewise") && html.includes("Teacher");
       return {
         url: window.location.pathname,
         formExists,
