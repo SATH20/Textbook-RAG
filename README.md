@@ -4,10 +4,7 @@
 
 Ask a question, get an answer straight from the NCERT Class 11 textbook, with the exact page number and the actual figure from that page. If the book doesn't cover it, the app says so instead of making something up.
 
-Built for the Dumroo AI internship take-home.
 
-**Live demo:** https://dumroo-rag.vercel.app  
-**Demo video:** https://www.loom.com/share/f0d51a2f8a784e399a2050233d73ee1b
 
 ---
 
